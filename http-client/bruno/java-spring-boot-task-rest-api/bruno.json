@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "java-spring-boot-task-rest-api",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

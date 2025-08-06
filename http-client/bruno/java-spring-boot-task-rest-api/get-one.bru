@@ -1,0 +1,19 @@
+meta {
+  name: get-one
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{host}}/tasks/:uuid
+  body: none
+  auth: inherit
+}
+
+params:path {
+  uuid: 
+}
+
+settings {
+  encodeUrl: true
+}
